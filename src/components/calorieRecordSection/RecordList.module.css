@@ -1,0 +1,26 @@
+.record-list {
+    list-style: none;
+    padding: 0;
+    border: 1px solid var(--theme-color-light);
+    border-radius: var(--theme-border-radius-smooth);
+}
+
+.record-list>li {
+    border-bottom: 1px solid var(--theme-color-normal);
+}
+
+.record-list>li:last-child {
+    border-bottom: none;
+}
+
+.placeholder {
+    color: var(--theme-color-normal);
+    text-align: center;
+    height: 100px;
+    width: 100%;
+    border: 1px solid var(--theme-color-normal);
+    border-radius: var(--theme-border-radius-smooth);
+    line-height: 100px;
+    margin: 20px 0;
+    font-size: 20px;
+}
